@@ -292,3 +292,5 @@
 #dmt-my-tr:focus-visible { outline: none; }
 #dmt-my-tr:focus-visible::after { outline: 2px solid #e6cf86; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { #dmt-my-tr.dmt-coin.busy::before { animation: none; border-color: #e6cf86; } #dmt-my-tr.dmt-coin::after { transition: none; } }
+/* (1.2.4) what the extension does, before its settings */
+.dual-model-thoughts-settings .dmt-intro { font-size: .82rem; line-height: 1.45; opacity: .9; padding: 6px 10px; margin: 0 0 8px; border-radius: 6px; background: rgba(127, 127, 127, .10); border-left: 3px solid rgba(139, 92, 246, .7); }

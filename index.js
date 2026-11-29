@@ -14,6 +14,7 @@ const I18N = {
     en: {
         ui_header: "Dual-Model Thoughts",
         ui_enable: "Enable thought generation",
+        ui_intro: "What it does — each part has its own switch below: the character's thoughts beside the reply; rewriting a reply in the style you like; translating replies, and your own messages too. All of it runs on its own model, connected right below.",
         ui_language: "Interface language",
         ui_api: "🔌 API Connection (OpenRouter / Custom)",
         ui_url: "URL API:",
@@ -129,6 +130,7 @@ Rules:
     ru: {
         ui_header: "Dual-Model Thoughts (Мысли)",
         ui_enable: "Включить генерацию мыслей",
+        ui_intro: "Что умеет — у каждой части свой переключатель ниже: мысли персонажа рядом с ответом; переписать ответ в нужном тебе стиле; перевести ответы и твои собственные сообщения. Всё это работает на своей модели — подключение сразу ниже.",
         ui_language: "Язык интерфейса",
         ui_api: "🔌 Подключение API (OpenRouter / свой)",
         ui_url: "URL API:",
@@ -389,6 +391,7 @@ function buildSettingsHtml() {
                     <option value="ru">Русский</option>
                 </select>
             </div>
+            <div class="dmt-intro">${escapeHtml(t('ui_intro'))}</div>
             ${sub(t('ui_api'), `
                 <div class="dmt-row"><label for="dmt-base-url">${t('ui_url')}</label><input type="text" id="dmt-base-url" class="text_pole" placeholder="https://openrouter.ai/api/v1"></div>
                 <div class="dmt-row"><label for="dmt-api-key">${t('ui_key')}</label><input type="password" id="dmt-api-key" class="text_pole" placeholder="sk-or-v1-..."><div class="menu_button dmt-icon" id="dmt-toggle-api-key" title="${t('ui_show_hide')}"><i class="fa-solid fa-eye"></i></div></div>
